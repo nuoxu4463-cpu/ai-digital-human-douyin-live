@@ -1,0 +1,41 @@
+# Runtime
+logs/
+outputs/
+tmp/
+*.log
+
+# Models and large assets
+models/
+checkpoints/
+weights/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.mp4
+*.mov
+*.avi
+*.wav
+*.mp3
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
